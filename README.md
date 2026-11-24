@@ -57,7 +57,7 @@ Aufteilungen schlägt sie Tit-for-Tat auf ungesehenen Gegnern in 14 Fällen und 
 
 ## Ehrliche Grenzen
 
-- **Eigenes Feld:** 16 selbst implementierte Strategien nach gängigen Beschreibungen, nicht Axelrods Teilnehmerliste und nicht die Bibliothek mit über 250 Strategien.
+- **Eigenes Feld:** 16 ohne Fremdpaket implementierte Strategien nach gängigen Beschreibungen, nicht Axelrods Teilnehmerliste und nicht die Bibliothek mit über 250 Strategien.
 - **Wertung:** Mittel gegen alle anderen, ohne Selbstspiel; andere Wertungen (Rangpunkte, Eliminationsrunden, evolutionäre Anteile) können die Reihenfolge ändern.
 - **Streuung:** 20 Wiederholungen je Paar, fester Seed; Plätze mit kleinem Abstand wechseln mit dem Seed.
 - **Trainierte Tabelle:** kleines Feld, kurzes Training, zwei Runden Gedächtnis. Kein Nachbau der in der Literatur trainierten Strategien (gegen mehr als 170 Gegner).
